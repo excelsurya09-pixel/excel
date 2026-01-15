@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Surya Excel</title>
+    <style>
+        /* Dasar Desain */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigasi */
+        nav {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Konten Utama */
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 20px;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 10px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #7f8c8d;
+        }
+
+        /* Skill Tag */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <strong>Portofolio Saya</strong>
+    </nav>
+
+    <header>
+        <h1>Surya Excel</h1>
+        <p>Siswa SMK Negeri Pasirian | Teknik Komputer dan Jaringan</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>Data Diri</h2>
+            <div class="info-grid">
+                <div class="label">Nama</div>
+                <div>Surya Excel</div>
+                
+                <div class="label">Umur</div>
+                <div>17 Tahun</div>
+                
+                <div class="label">Sekolah</div>
+                <div>SMK NEGERI PASIRIAN</div>
+                
+                <div class="label">Jurusan</div>
+                <div>Teknik Komputer dan Jaringan (TKJ)</div>
+                
+                <div class="label">Alamat</div>
+                <div>Pulo, Indonesia</div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Keahlian TKJ</h2>
+            <div class="skills">
+                <span class="skill-tag">Instalasi Jaringan</span>
+                <span class="skill-tag">Mikrotik</span>
+                <span class="skill-tag">Linux Server</span>
+                <span class="skill-tag">Troubleshooting Hardware</span>
+                <span class="skill-tag">Manajemen Bandwidth</span>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Kontak</h2>
+            <p>Saya tertarik untuk belajar hal baru di dunia teknologi. Mari terhubung!</p>
+            <p style="margin-top: 10px;">📧 Email: suryaexcel@example.com (Ganti dengan emailmu)</p>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2024 Surya Excel. Dibuat dengan semangat.
+    </footer>
+
+</body>
+</html>
